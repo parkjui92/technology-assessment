@@ -1,4 +1,4 @@
-# ta-kit · 기술영향평가
+# technology-assessment · 기술영향평가
 
 **Claude Code와 Codex에서 기술영향평가를 진행하는 플러그인입니다.** 기술이 도입되면 어떤 집단이 편익과 부담을 나눠 갖는지 살피고, 현행 방식을 유지할 때와 정책을 바꿀 때의 차이를 비교합니다.
 
@@ -8,12 +8,14 @@
 
 ## 설치
 
+저장소 이름은 `technology-assessment`이고, 마켓플레이스와 플러그인 이름은 기존과 같이 `ta-kit`입니다.
+
 ### Codex
 
 [플러그인 마켓플레이스](https://developers.openai.com/codex/plugins/build/)를 지원하는 Codex CLI에서 실행합니다.
 
 ```bash
-codex plugin marketplace add parkjui92/ta-kit
+codex plugin marketplace add parkjui92/technology-assessment
 codex plugin add ta-kit@ta-kit
 codex plugin list --marketplace ta-kit
 ```
@@ -23,7 +25,7 @@ codex plugin list --marketplace ta-kit
 ### Claude Code
 
 ```bash
-claude plugin marketplace add parkjui92/ta-kit
+claude plugin marketplace add parkjui92/technology-assessment
 claude plugin install ta-kit@ta-kit
 ```
 

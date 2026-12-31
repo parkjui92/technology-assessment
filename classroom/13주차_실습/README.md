@@ -16,9 +16,9 @@
 
 ## 함께 여는 저장소
 
-- 기술영향평가팀 플러그인 ta-kit: https://github.com/parkjui92/ta-kit
+- 기술영향평가팀 플러그인 ta-kit: https://github.com/parkjui92/technology-assessment
   - 해보기 ①에서 뜯어 보는 저장소이자, 해보기 ②의 이슈를 등록하는 저장소
-  - Claude Code에 설치: `/plugin marketplace add parkjui92/ta-kit` 다음에 `/plugin install ta-kit@ta-kit`
+  - Claude Code에 설치: `/plugin marketplace add parkjui92/technology-assessment` 다음에 `/plugin install ta-kit@ta-kit`
   - 설치가 안 되면 GitHub에서 Code → Download ZIP으로 받아 폴더를 열어도 됨
   - 내려받지 않고 GitHub 화면에서 열어도 됨
 - KISTEP 「2025년 기술영향평가」(해보기 ②에서 고를 때): https://www.kistep.re.kr/reportDetail.es?mid=a10305020000&rpt_tp=831-006&rpt_no=RES0220260029
